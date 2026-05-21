@@ -1,0 +1,11 @@
+# GUI is Tkinter (bundled with CPython — no dependency needed).
+# Playback uses OpenCV's bundled FFmpeg; Pillow bridges frames into Tkinter.
+#
+# Versions below are the ones this app was developed and tested against. Loosen
+# the pins if you need to, but these are known-good.
+opencv-python-headless>=4.10,<5
+Pillow>=10.0
+numpy>=1.24
+
+# Only needed to build a standalone executable (see README "Building an executable").
+# pyinstaller>=6.0
